@@ -33,8 +33,8 @@ const Footer = () => {
             <h3 className="font-semibold heading-gradient mb-4">{t('game')}</h3>
             <ul className="space-y-2 text-muted-foreground">
               <li><Link to="/" className="hover:text-primary transition-colors">{t('navHome')}</Link></li>
-              <li><Link to="/nexus" className="hover:text-primary transition-colors">{t('navNexus')}</Link></li>
               <li><Link to="/runeduel" className="hover:text-primary transition-colors">RuneDuel</Link></li>
+              <li><Link to="/nexus" className="hover:text-primary transition-colors">{t('navNexus')}</Link></li>
               <li><Link to="/roadmap" className="hover:text-primary transition-colors">{t('navRoadmap')}</Link></li>
               <li><a href="https://store.steampowered.com/app/4031220/DraQu_El_Despertar_de_los_Elementos/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">{t('steamPage')}</a></li>
             </ul>

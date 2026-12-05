@@ -240,7 +240,7 @@
   "roadLater1": "RuneDuel: revisar el equilibrio y los combates contra jefes tras la versión en solitario.",
   "roadLater2": "La Forja y el competitivo de RuneDuel quedan fuera de la primera versión PvE.",
   "roadLater3": "Explorar un cooperativo más amplio en Nexus, la progresión compartida de la taberna y el concepto de Riftbound.",
-  "roadNote": "El orden puede cambiar con las pruebas y los comentarios de los jugadores. RuneDuel PvE no tiene fecha de lanzamiento anunciada.",
+  "roadNote": "El orden del roadmap puede cambiar con las pruebas y los comentarios de los jugadores.",
   "roadLink": "Ver el roadmap",
   "followTitle": "Sigue el desarrollo de DraQu",
   "followDesc": "Lee las novedades en Steam o comparte tu experiencia en Discord.",
@@ -253,7 +253,7 @@
   "faqRuneQ": "¿RuneDuel ya está disponible?",
   "faqRuneA": "Todavía no. RuneDuel está en desarrollo. Su primera versión se centra en Aventura y Pruebas en solitario, sin PvP ni Forja.",
   "faqDateQ": "¿Cuándo sale RuneDuel?",
-  "faqDateA": "No hay una fecha anunciada. El roadmap explica qué falta antes de la primera versión en solitario.",
+  "faqDateA": "El estreno del PvE en solitario está previsto para el {{date}}. La fecha es provisional y depende de las pruebas finales.",
   "faqLangQ": "¿En qué idiomas está disponible?",
   "faqLangA": "La ficha de Steam muestra la lista actual de idiomas de la interfaz y el audio del juego. La web tiene su propio selector de idioma.",
   "faqNewsQ": "¿Dónde veo las novedades?",
@@ -265,5 +265,7 @@
   "nexusScreenshotAlt": "Partida de Nexus con cartas boca abajo, secuencias elementales y recursos compartidos.",
   "nexusScreenshotCaption": "Nexus en acción · captura oficial de Steam",
   "faqEarlyQ": "¿Por qué está DraQu en acceso anticipado?",
-  "faqEarlyA": "Puedes jugar a Nexus mientras DraQu sigue en desarrollo. Lo que nos contáis tras vuestras partidas nos ayuda a decidir qué mejorar primero."
+  "faqEarlyA": "Puedes jugar a Nexus mientras DraQu sigue en desarrollo. Lo que nos contáis tras vuestras partidas nos ayuda a decidir qué mejorar primero.",
+  "runeDateLabel": "Estreno previsto del PvE",
+  "runeDateCaveat": "Fecha provisional, sujeta a las pruebas finales."
 }

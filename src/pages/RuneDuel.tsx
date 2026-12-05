@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Compass, Diamond, Layers3, Sparkles } from "lucide-react";
-import { FeatureGrid, Follow, Jump, Pill } from "@/components/Editorial";
+import { FeatureGrid, Follow, Jump, Pill, RuneLaunch } from "@/components/Editorial";
 import { RUNEDUEL_LOGO } from "@/lib/site";
 
 function RuneCard({ top, right, bottom, left, rival = false }: { top: number, right: number, bottom: number, left: number, rival?: boolean }) {
@@ -41,6 +41,7 @@ export default function RuneDuel() {
         <Pill tone="active">{t("stateActive")}</Pill>
         <h1 className="rune-heading"><img src={RUNEDUEL_LOGO} alt="RuneDuel" width={760} height={178} fetchPriority="high" /></h1>
         <p className="mast-hook">{t("runeHook")}</p><p className="lede">{t("runeLead")}</p>
+        <RuneLaunch />
         <div className="button-row"><Jump to="/roadmap" primary>{t("roadLink")}</Jump><Jump to="/faq">{t("faq")}</Jump></div>
       </div>
     </header>

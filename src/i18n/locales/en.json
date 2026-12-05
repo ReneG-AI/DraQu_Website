@@ -240,7 +240,7 @@
   "roadLater1": "RuneDuel: review balance and boss encounters after the solo release.",
   "roadLater2": "RuneDuel Forge and competitive play are outside the first PvE release.",
   "roadLater3": "Explore broader Nexus co-op, shared Tavern progression and the Riftbound concept.",
-  "roadNote": "The roadmap may change after testing and player feedback. There is no announced release date for RuneDuel PvE.",
+  "roadNote": "The roadmap may change after testing and player feedback.",
   "roadLink": "View the roadmap",
   "followTitle": "Follow DraQu’s development",
   "followDesc": "Read updates on Steam or share your experience on Discord.",
@@ -253,7 +253,7 @@
   "faqRuneQ": "Is RuneDuel available yet?",
   "faqRuneA": "Not yet. RuneDuel is in development. Its first release is focused on solo Adventure and Trials, not PvP or the Forge.",
   "faqDateQ": "When will RuneDuel be released?",
-  "faqDateA": "There is no announced date. The roadmap shows what needs to happen before the first solo release.",
+  "faqDateA": "The solo PvE release is targeted for {{date}}. The date is provisional and depends on final testing.",
   "faqLangQ": "What languages are supported?",
   "faqLangA": "The Steam page has the current list of game interface and audio languages. The website has a separate language selector.",
   "faqNewsQ": "Where do I find updates?",
@@ -265,5 +265,7 @@
   "nexusScreenshotAlt": "Nexus match with face-down cards, elemental sequences and shared resources.",
   "nexusScreenshotCaption": "Nexus gameplay · official Steam screenshot",
   "faqEarlyQ": "Why is DraQu in Early Access?",
-  "faqEarlyA": "You can play Nexus now while DraQu is still in development. Feedback from real matches helps us decide what to improve first."
+  "faqEarlyA": "You can play Nexus now while DraQu is still in development. Feedback from real matches helps us decide what to improve first.",
+  "runeDateLabel": "Target date for the PvE release",
+  "runeDateCaveat": "Provisional date, subject to final testing."
 }
