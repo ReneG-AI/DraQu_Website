@@ -240,7 +240,7 @@
   "roadLater1": "RuneDuel：单人版本发布后，评估平衡和首领战。",
   "roadLater2": "RuneDuel 的锻造与竞技不在首个 PvE 版本中。",
   "roadLater3": "探索更多 Nexus 合作玩法、酒馆共享进度与 Riftbound 概念。",
-  "roadNote": "计划顺序可能根据测试和玩家反馈调整。RuneDuel PvE 尚未公布发布日期。",
+  "roadNote": "路线图可能根据测试结果和玩家反馈调整。",
   "roadLink": "查看路线图",
   "followTitle": "关注 DraQu 的开发进展",
   "followDesc": "在 Steam 阅读更新，或到 Discord 分享游玩体验。",
@@ -253,7 +253,7 @@
   "faqRuneQ": "RuneDuel 上线了吗？",
   "faqRuneA": "还没有。RuneDuel 正在开发中，首版专注于单人冒险和试炼，不含 PvP 或锻造。",
   "faqDateQ": "RuneDuel 什么时候发布？",
-  "faqDateA": "目前没有公布日期。路线图说明首个单人版本发布前还有哪些工作。",
+  "faqDateA": "单人 PvE 预计于 {{date}} 上线。日期暂定，以最终测试为准。",
   "faqLangQ": "支持哪些语言？",
   "faqLangA": "请在 Steam 商店页面查看当前游戏界面和音频语言。网站有独立的语言选择器。",
   "faqNewsQ": "在哪里查看更新？",
@@ -265,5 +265,7 @@
   "nexusScreenshotAlt": "Nexus 对局：背面朝上的卡牌、元素序列和共享资源。",
   "nexusScreenshotCaption": "Nexus 实机画面 · Steam 官方截图",
   "faqEarlyQ": "为什么 DraQu 采用抢先体验？",
-  "faqEarlyA": "DraQu 仍在开发中，但你现在就能游玩 Nexus。玩家的实战反馈能帮助我们确定优先改进的内容。"
+  "faqEarlyA": "DraQu 仍在开发中，但你现在就能游玩 Nexus。玩家的实战反馈能帮助我们确定优先改进的内容。",
+  "runeDateLabel": "PvE 预计上线日期",
+  "runeDateCaveat": "日期暂定，以最终测试为准。"
 }

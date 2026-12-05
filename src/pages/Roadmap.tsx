@@ -1,6 +1,6 @@
 import { CheckCircle2, Compass, Flag } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { Follow, Jump, Pill } from "@/components/Editorial";
+import { Follow, Jump, Pill, RuneLaunch } from "@/components/Editorial";
 
 const phases = [
   { id: "nexus-live", tone: "live", status: "stateLive", title: "roadNexusTitle", body: "roadNexusBody", bullets: ["roadNexus1", "roadNexus2"], icon: CheckCircle2, link: "/nexus", label: "nexusLink" },
@@ -23,6 +23,7 @@ export default function Roadmap() {
       {phases.map((p, index) => <article id={p.id} key={p.id} className={`road-card road-${p.tone}`}>
         <div className="road-marker"><p.icon aria-hidden="true" /><span>0{index + 1}</span></div>
         <div><Pill tone={p.tone}>{t(p.status)}</Pill><h2>{t(p.title)}</h2><p>{t(p.body)}</p>
+          {p.id === "runeduel-pve" && <RuneLaunch />}
           <ul>{p.bullets.map((key) => <li key={key}>{t(key)}</li>)}</ul>
           {"link" in p && <Jump to={p.link}>{t(p.label)}</Jump>}
         </div>

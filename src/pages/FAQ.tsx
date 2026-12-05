@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Follow } from "@/components/Editorial";
-import { DISCORD, NEWS, STEAM } from "@/lib/site";
+import { DISCORD, NEWS, STEAM, formatRuneDuelTarget } from "@/lib/site";
 import { Link } from "react-router-dom";
 
 const topics = [
@@ -16,9 +16,10 @@ const topics = [
 ] as const;
 
 export default function FAQ() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const answer = (key: string) => t(key, { date: formatRuneDuelTarget(i18n.resolvedLanguage) });
   const structured = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: topics.map(([, q, a]) => ({
-    "@type": "Question", name: t(q), acceptedAnswer: { "@type": "Answer", text: t(a) },
+    "@type": "Question", name: t(q), acceptedAnswer: { "@type": "Answer", text: answer(a) },
   })) };
   return <main className="editorial theme-road">
     <script type="application/ld+json">{JSON.stringify(structured)}</script>
@@ -27,7 +28,7 @@ export default function FAQ() {
       <Accordion type="single" collapsible>
         {topics.map(([id, q, a, dest, link]) => <AccordionItem key={id} value={id}>
           <AccordionTrigger className="text-start">{t(q)}</AccordionTrigger>
-          <AccordionContent><p>{t(a)}</p>{dest.startsWith("/") ? <Link to={dest}>{t(link)}</Link> : <a href={dest} target="_blank" rel="noopener noreferrer">{t(link)}</a>}</AccordionContent>
+          <AccordionContent><p>{answer(a)}</p>{dest.startsWith("/") ? <Link to={dest}>{t(link)}</Link> : <a href={dest} target="_blank" rel="noopener noreferrer">{t(link)}</a>}</AccordionContent>
         </AccordionItem>)}
       </Accordion>
     </section><Follow />

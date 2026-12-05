@@ -134,3 +134,15 @@
 @media (max-width: 360px) {
   .nav-steam { display:none; }
 }
+
+.home-launch .home-mast-body { min-height:min(655px, calc(100svh - 66px)); }
+.home-launch h1.home-rune-mark img { width:clamp(16rem, 55vw, 46rem); max-width:100%; height:auto; }
+.launch-date { display:flex; gap:.75rem; align-items:start; border:1px solid #e8c48466; border-radius:.45rem; padding:.7rem 1rem; text-align:start; background:#141a15e8; color:var(--gold); width:fit-content; max-width:100%; }
+.launch-date svg { flex:none; margin-top:.24rem; }
+.editorial .launch-date p { margin:0; font-size:.8rem; }
+.editorial .launch-date p:first-child { color:var(--gold); font-weight:700; }
+.launch-date time { display:block; font-family:var(--display); font-size:clamp(1.05rem,3vw,1.3rem); color:var(--ink); font-weight:700; }
+.mast-inner .launch-date, .road-card .launch-date { margin-top:1rem; }
+@media (max-width: 650px) {
+  .home-launch .home-mast-body { min-height:0; padding-block:3.5rem 3rem; }
+}

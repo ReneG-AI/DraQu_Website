@@ -240,7 +240,7 @@
   "roadLater1": "RuneDuel : revoir l’équilibrage et les affrontements de boss après la sortie solo.",
   "roadLater2": "La Forge et le jeu compétitif de RuneDuel sont hors du premier JcE.",
   "roadLater3": "Explorer une coopération Nexus élargie, la progression partagée de la taverne et le concept Riftbound.",
-  "roadNote": "L’ordre peut changer après les tests et les retours des joueurs. Le JcE de RuneDuel n’a pas de date annoncée.",
+  "roadNote": "La feuille de route peut évoluer après les tests et les retours des joueurs.",
   "roadLink": "Voir la feuille de route",
   "followTitle": "Suivez le développement de DraQu",
   "followDesc": "Lisez les actualités sur Steam ou partagez votre expérience sur Discord.",
@@ -253,7 +253,7 @@
   "faqRuneQ": "RuneDuel est-il déjà disponible ?",
   "faqRuneA": "Pas encore. RuneDuel est en développement. Sa première version se concentre sur l’Aventure et les Épreuves en solo, sans JcJ ni Forge.",
   "faqDateQ": "Quand sortira RuneDuel ?",
-  "faqDateA": "Aucune date n’a été annoncée. La feuille de route indique ce qu’il reste à faire avant la première sortie solo.",
+  "faqDateA": "La sortie du JcE en solo est prévue le {{date}}. Cette date provisoire dépend des derniers tests.",
   "faqLangQ": "Quelles langues sont disponibles ?",
   "faqLangA": "La page Steam présente les langues actuelles de l’interface et de l’audio du jeu. Le site dispose de son propre sélecteur de langue.",
   "faqNewsQ": "Où trouver les nouveautés ?",
@@ -265,5 +265,7 @@
   "nexusScreenshotAlt": "Partie de Nexus : cartes face cachée, séries élémentaires et ressources communes.",
   "nexusScreenshotCaption": "Nexus en jeu · capture officielle Steam",
   "faqEarlyQ": "Pourquoi DraQu est-il en accès anticipé ?",
-  "faqEarlyA": "Vous pouvez jouer à Nexus pendant que DraQu est encore en développement. Vos retours après les parties nous aident à choisir les améliorations prioritaires."
+  "faqEarlyA": "Vous pouvez jouer à Nexus pendant que DraQu est encore en développement. Vos retours après les parties nous aident à choisir les améliorations prioritaires.",
+  "runeDateLabel": "Sortie JcE prévue",
+  "runeDateCaveat": "Date provisoire, sous réserve des derniers tests."
 }
