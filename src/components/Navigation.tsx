@@ -10,7 +10,7 @@ export default function Navigation() {
   return (
     <header className="site-bar">
       <nav className="site-nav frame" aria-label={t("menuLabel")}>
-        <Link className="site-brand" to="/">DraQu<span aria-hidden="true">◆</span></Link>
+        <Link className="site-brand" to="/">DraQu</Link>
         <div className="nav-links">
           {mainLinks.map(([to, key]) => <NavLink key={to} to={to} end={to === "/"}>{t(key)}</NavLink>)}
         </div>

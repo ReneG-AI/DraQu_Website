@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 
 const topics = [
   ["available", "faqAvailableQ", "faqAvailableA", STEAM, "steamPage"],
+  ["early", "faqEarlyQ", "faqEarlyA", "/roadmap", "roadLink"],
   ["coop", "faqPlayersQ", "faqPlayersA", "/nexus", "nexusLink"],
   ["rune", "faqRuneQ", "faqRuneA", "/runeduel", "runeLink"],
   ["dates", "faqDateQ", "faqDateA", "/roadmap", "roadLink"],
