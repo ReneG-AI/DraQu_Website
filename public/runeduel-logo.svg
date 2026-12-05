@@ -1,15 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 178" role="img" aria-labelledby="name">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="178" viewBox="0 0 760 178" role="img" aria-labelledby="name">
 <title id="name">RuneDuel</title>
 <defs>
  <linearGradient id="gold" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff5ce"/><stop offset=".43" stop-color="#e7bd77"/><stop offset=".52" stop-color="#c8914c"/><stop offset="1" stop-color="#8f552b"/></linearGradient>
  <linearGradient id="steel" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff7db"/><stop offset=".46" stop-color="#e2d4b8"/><stop offset=".53" stop-color="#b3a78e"/><stop offset="1" stop-color="#847b69"/></linearGradient>
  <radialGradient id="enamel"><stop stop-color="#19433a"/><stop offset="1" stop-color="#10201d"/></radialGradient>
- <path id="r" fill-rule="evenodd" d="M0 0H43L58 15V37L46 49L65 86H45L29 52H17V78L24 86H0ZM17 14V38H35L41 32V20L35 14Z"/>
- <path id="u" d="M0 0H21L17 7V64L25 72H36L44 64V7L40 0H61V68L44 86H17L0 68Z"/>
- <path id="n" d="M0 0H16L43 50V8L38 0H62L58 8V86H44L15 34V78L20 86H0Z"/>
- <path id="e" d="M0 0H53V19L44 14H17V35H43V49H17V72H44L53 64V86H0Z"/>
- <path id="d" fill-rule="evenodd" d="M0 0H39L62 22V64L39 86H0ZM17 14V72H33L45 60V26L33 14Z"/>
- <path id="l" d="M0 0H23L17 8V72H41L53 62V86H0Z"/>
 </defs>
 <path d="M92 10 151 36 175 89 151 142 92 168 33 142 9 89 33 36Z" fill="#121813" stroke="#573e2b" stroke-width="2"/>
 <path d="M92 19 145 42 165 89 145 136 92 159 39 136 19 89 39 42Z" fill="url(#enamel)" stroke="url(#gold)" stroke-width="3"/>
@@ -20,11 +14,15 @@
 </g>
 <path d="M92 69 105 85 92 108 79 85Z" fill="url(#gold)"/>
 <path d="m92 76 6 9-6 13-6-13Z" fill="#f1ffe2"/>
-<path d="M92 14 99 23 92 31 85 23ZM92 147l7 8-7 9-7-9Z" fill="#efcb83"/>
-<g transform="translate(201 43)" stroke="#4f321e" stroke-width="1.25" stroke-linejoin="round">
- <g fill="url(#gold)"><use href="#r"/><use href="#u" x="70"/><use href="#n" x="139"/><use href="#e" x="208"/></g>
- <g fill="url(#steel)"><use href="#d" x="279"/><use href="#u" x="349"/><use href="#e" x="418"/><use href="#l" x="480"/></g>
+<!-- Four orientation marks echo the four playable edges of a RuneDuel card. -->
+<g id="card-edge-marks" fill="#efcb83" stroke="#573e2b" stroke-width="1">
+ <path d="M92 17 100 25 92 33 84 25Z"/>
+ <path d="M92 145 100 153 92 161 84 153Z"/>
+ <path d="M28 81 36 89 28 97 20 89Z"/>
+ <path d="M156 81 164 89 156 97 148 89Z"/>
 </g>
-<path d="M201 146h217l17 5 17-5h281M201 31h217l17-5 17 5h281" fill="none" stroke="#b48b52" stroke-opacity=".55"/>
-<path d="m435 143 7 8-7 8-7-8Zm0-125 7 8-7 8-7-8Z" fill="#c6a56b"/>
+<g transform="translate(201 43)" stroke="#4f321e" stroke-width="1.25" stroke-linejoin="round">
+ <g fill="url(#gold)"><path fill-rule="evenodd" d="M0 0H43L58 15V37L46 49L65 86H45L29 52H17V78L24 86H0ZM17 14V38H35L41 32V20L35 14Z"/><path d="M0 0H21L17 7V64L25 72H36L44 64V7L40 0H61V68L44 86H17L0 68Z" transform="translate(70 0)"/><path d="M0 0H16L43 50V8L38 0H62L58 8V86H44L15 34V78L20 86H0Z" transform="translate(139 0)"/><path d="M0 0H53V19L44 14H17V35H43V49H17V72H44L53 64V86H0Z" transform="translate(208 0)"/></g>
+ <g fill="url(#steel)"><path fill-rule="evenodd" d="M0 0H39L62 22V64L39 86H0ZM17 14V72H33L45 60V26L33 14Z" transform="translate(279 0)"/><path d="M0 0H21L17 7V64L25 72H36L44 64V7L40 0H61V68L44 86H17L0 68Z" transform="translate(349 0)"/><path d="M0 0H53V19L44 14H17V35H43V49H17V72H44L53 64V86H0Z" transform="translate(418 0)"/><path d="M0 0H23L17 8V72H41L53 62V86H0Z" transform="translate(480 0)"/></g>
+</g>
 </svg>
