@@ -22,7 +22,6 @@
 .editorial h3 { font-size:clamp(1.3rem, 3vw, 1.8rem); }
 .editorial p, .road-card li { color:var(--muted); line-height:1.65; }
 .editorial .eyebrow { color:var(--accent); font-size:.72rem; font-weight:750; letter-spacing:.19em; text-transform:uppercase; }
-.eyebrow span { margin-inline-end:.4rem; }
 .editorial .lede { max-width:42rem; font-size:clamp(1rem, 2vw, 1.18rem); }
 .home-mast { background-size:cover; background-position:center; border-bottom:1px solid var(--border); text-align:center; }
 .home-mast-body { min-height:min(680px, calc(100svh - 66px)); display:flex; flex-direction:column; align-items:center; justify-content:center; padding:3rem 0 4.5rem; gap:1rem; }

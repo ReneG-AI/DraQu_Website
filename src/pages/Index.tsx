@@ -11,7 +11,7 @@ export default function Index() {
   return <main className="editorial">
     <section className="home-mast" style={{ backgroundImage: `linear-gradient(180deg,#0e100e63 0%, #111410b0 62%, #101310 100%), url("${tavern}")` }}>
       <div className="frame home-mast-body">
-        <p className="eyebrow"><span aria-hidden="true">◆</span> ALT F4 GAMES</p>
+        <p className="eyebrow">ALT F4 GAMES</p>
         <h1><img src={draqu} alt="DraQu: Elemental Awakening" width={690} height={313} fetchPriority="high" /></h1>
         <p className="home-hook">{t("homeHook")}</p>
         <p className="lede">{t("homeLead")}</p>
