@@ -6,7 +6,6 @@
 .site-bar { position:sticky; top:0; z-index:50; background:#101411f5; border-bottom:1px solid var(--border); backdrop-filter:blur(14px); }
 .site-nav { min-height:66px; display:flex; align-items:center; justify-content:space-between; gap:1.2rem; }
 .site-brand { color:var(--ink); font:700 1.65rem var(--display); white-space:nowrap; }
-.site-brand span { margin-inline-start:.5rem; color:var(--gold); font: .58rem sans-serif; vertical-align:middle; }
 .nav-links, .nav-actions { display:flex; align-items:center; gap:clamp(.65rem, 1.6vw, 1.65rem); }
 .nav-links a, .mobile-links a { color:var(--muted); font-weight:650; font-size:.94rem; padding:.65rem .15rem; }
 .nav-links a:hover, .nav-links a[aria-current], .mobile-links a[aria-current] { color:var(--gold); }
