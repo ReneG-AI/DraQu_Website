@@ -23,3 +23,10 @@ This repo includes a GitHub Actions workflow that builds the site and publishes 
 
 - If you use a custom domain, set it in **Settings -> Pages**.
 - The site base is automatic for GitHub Pages. If you need a custom base URL, set `VITE_BASE_URL` in the workflow.
+
+## Website content
+
+- Public pages: home, Nexus, RuneDuel, roadmap and FAQ. The support and legal routes remain available through the footer.
+- Update player-facing copy in `src/i18n/locales/` (six website languages). Keep the roadmap scoped to confirmed availability, the current milestone, and ideas without a release commitment.
+- `public/runeduel-logo.svg` is the scalable RuneDuel website logo.
+- `npm run build` generates deployable HTML entry points and metadata for direct links on GitHub Pages. To emulate the production base path: `GITHUB_REPOSITORY=ReneG-AI/DraQu_Website npm run build`.
