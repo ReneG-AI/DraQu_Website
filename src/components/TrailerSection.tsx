@@ -1,45 +1,30 @@
-import { useTranslation } from 'react-i18next';
+import { useState } from "react";
+import { useTranslation } from "react-i18next";
+import { Play } from "lucide-react";
+import tavern from "@/assets/tavern-web.webp";
 
-const TrailerSection = () => {
+export default function TrailerSection() {
   const { t } = useTranslation();
-
+  const [playing, setPlaying] = useState(false);
   return (
-    <section id="trailer" className="relative py-20 px-6 overflow-hidden">
-      {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-background via-mystic-purple/5 to-background" />
-      
-      <div className="relative z-10 max-w-5xl mx-auto">
-        {/* Title */}
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 heading-gradient">
-            {t('watchTrailer')}
-          </h2>
-          <p className="text-lg text-mist-light max-w-2xl mx-auto">
-            {t('trailerDescription')}
-          </p>
-        </div>
-
-        {/* Video Container */}
-        <div className="relative rounded-2xl overflow-hidden shadow-elegant border border-border/20 bg-card/50 backdrop-blur-sm">
-          {/* Aspect ratio container for responsive video */}
-          <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
-            <iframe
-              className="absolute top-0 left-0 w-full h-full"
-              src="https://www.youtube.com/embed/yKd9jKCQ7TA"
-              title="DraQu Trailer"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
-          </div>
-        </div>
-
-        {/* Floating particles effect */}
-        <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-ancient-gold rounded-full opacity-40 animate-ping" style={{ animationDelay: '1s' }} />
-        <div className="absolute top-1/2 right-1/4 w-1 h-1 bg-ethereal-blue rounded-full opacity-60 animate-ping" style={{ animationDelay: '3s' }} />
+    <section id="trailer" className="frame editorial-block trailer-panel">
+      <div className="section-lead"><p className="eyebrow">DRAQU / VIDEO</p><h2>{t("watchTrailer")}</h2></div>
+      <div className="trailer-media">
+        {playing ? (
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/yKd9jKCQ7TA?autoplay=1"
+            title={t("watchTrailer")}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+            ref={(frame) => frame?.focus()}
+          />
+        ) : (
+          <button type="button" onClick={() => setPlaying(true)} aria-label={t("watchTrailer")} style={{ backgroundImage: `linear-gradient(180deg,#14161430,#14161499), url("${tavern}")` }}>
+            <span className="trailer-play" aria-hidden="true"><Play fill="currentColor" /></span>
+          </button>
+        )}
       </div>
+      <a className="trailer-link" href="https://www.youtube.com/watch?v=yKd9jKCQ7TA" target="_blank" rel="noopener noreferrer">{t("watchOnYouTube")}</a>
     </section>
   );
-};
-
-export default TrailerSection;
+}

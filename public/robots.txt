@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://reneg-ai.github.io/DraQu_Website/sitemap.xml

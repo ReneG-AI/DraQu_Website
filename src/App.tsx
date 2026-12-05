@@ -1,7 +1,4 @@
 import { useEffect } from "react";
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Outlet, useLocation } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
@@ -12,10 +9,13 @@ import Guidelines from "./pages/Guidelines";
 import Contact from "./pages/Contact";
 import FAQ from "./pages/FAQ";
 import Roadmap from "./pages/Roadmap";
+import Nexus from "./pages/Nexus";
+import RuneDuel from "./pages/RuneDuel";
+import { useTranslation } from "react-i18next";
+import "./editorial.css";
 import Navigation from "./components/Navigation";
 import Footer from "./components/Footer";
 
-const queryClient = new QueryClient();
 
 const ScrollToHash = () => {
   const location = useLocation();
@@ -26,7 +26,7 @@ const ScrollToHash = () => {
     const timeout = setTimeout(() => {
       const element = document.getElementById(id);
       if (element) {
-        element.scrollIntoView({ behavior: "smooth", block: "start" });
+        element.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
       }
     }, 0);
 
@@ -47,8 +47,23 @@ const ScrollToTop = () => {
   return null;
 };
 
+const metaTitles: Record<string, string> = { "/": "DraQu: Elemental Awakening", "/nexus": "Nexus", "/runeduel": "RuneDuel", "/roadmap": "roadmapPageTitle", "/faq": "faqPageTitle", "/contact": "contactUs", "/privacy": "privacyPolicy", "/terms": "termsOfService", "/cookies": "cookiesPolicy", "/guidelines": "communityGuidelines" };
+const CurrentPage = () => {
+  const { pathname } = useLocation();
+  const { t, i18n } = useTranslation();
+  useEffect(() => {
+    const path = pathname.replace(/\/$/, "") || "/";
+    const key = metaTitles[path];
+    document.title = path === "/" ? metaTitles["/"] : `${key ? t(key) : "404"} | DraQu`;
+    document.documentElement.lang = i18n.resolvedLanguage || "en";
+    document.documentElement.dir = i18n.dir();
+  }, [pathname, t, i18n, i18n.resolvedLanguage]);
+  return null;
+};
+
 const ShellLayout = () => (
   <div className="min-h-screen bg-background">
+    <CurrentPage />
     <Navigation />
     <div>
       <Outlet />
@@ -60,10 +75,7 @@ const ShellLayout = () => (
 const baseName = (import.meta.env.BASE_URL || "/").replace(/\/$/, "");
 
 const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <Toaster />
-    <Sonner />
-    <BrowserRouter basename={baseName || "/"}>
+  <BrowserRouter basename={baseName || "/"}>
       <ScrollToTop />
       <ScrollToHash />
       <Routes>
@@ -75,13 +87,14 @@ const App = () => (
           <Route path="/guidelines" element={<Guidelines />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/faq" element={<FAQ />} />
+          <Route path="/nexus" element={<Nexus />} />
+          <Route path="/runeduel" element={<RuneDuel />} />
           <Route path="/roadmap" element={<Roadmap />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
-    </BrowserRouter>
-  </QueryClientProvider>
+  </BrowserRouter>
 );
 
 export default App;

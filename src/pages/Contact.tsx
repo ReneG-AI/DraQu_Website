@@ -29,11 +29,11 @@ const Contact = () => {
     const mailSubject = subject || t("contactUs");
     const mailBody = lines.join("\n");
     window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
-    form.reset();
+
   };
 
   return (
-    <main className="pt-24 pb-16 px-6">
+    <main className="pt-14 pb-16 px-6">
       <div className="container mx-auto max-w-4xl">
         <h1 className="text-4xl md:text-5xl font-bold heading-gradient mb-8 text-center">
           {t('contactUs')}
@@ -77,6 +77,7 @@ const Contact = () => {
               <CardTitle className="heading-gradient">{t('contactSendMessage')}</CardTitle>
             </CardHeader>
             <CardContent>
+              <p className="mb-4 text-muted-foreground">{t("contactEmailNote")}</p>
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
@@ -143,7 +144,7 @@ const Contact = () => {
                 </div>
                 
                 <Button type="submit" className="w-full" variant="mystic">
-                  {t('contactSend')}
+                  {t('contactOpenEmail')}
                 </Button>
               </form>
             </CardContent>
